@@ -6,6 +6,12 @@ The Netflix (NFLX) 10-K uses the following in its HTML as page breaks:
 <hr style="page-break-after:always">
 ```
 
+The Medallion Corp (TAXI) 10-K uses the following:
+
+```
+<p style="page-break-before:always"></p>
+```
+
 Other filings may or may not use this. It is the goal of this tool to determine how many documents have page breaks and how many don't.
 
 This is the general process that we'll use to come to a conclusion:
